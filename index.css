@@ -1,0 +1,563 @@
+* {
+    box-sizing: border-box;
+    border: 2px solid #2A2E45;
+}
+
+body {
+    color: #F4F6FB;
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121420;
+}
+
+nav {
+    background-color: #1E2235;
+}
+
+main {
+    background-color: #181B2C;
+}
+
+section {
+    background-color: #121420;
+}
+
+aside {
+    background-color: #181B2C;
+}
+
+footer {
+    background-color: #252A42;
+}
+
+.altura {
+    height: 200px;
+}
+
+.titulo {
+    background-color: #1E2235;
+}
+
+.azul {
+    background-color: #121420;
+}
+
+.salmon {
+    background-color: #181B2C;
+}
+
+.verde {
+    background-color: #121420;
+}
+
+.amarillo {
+    background-color: #1E2235;
+}
+
+.morado {
+    background-color: #181B2C;
+}
+
+.ros {
+    background-color: #121420;
+}
+
+/* El Hover*/
+.boton {
+    background-color: #1E2235;
+    color: #F4F6FB;
+    padding: 15px;
+}
+
+.boton:hover {
+    background-color: #7C5CFF;
+}
+
+/* EL Active*/
+.botton {
+    background-color: #181B2C;
+    color: #F4F6FB;
+    padding: 15px;
+}
+
+.botton:active {
+    background-color: #38BDF8;
+}
+
+/* Focus */
+input:focus {
+    border: 3px solid #7C5CFF;
+    background-color: #121420;
+}
+
+.color {
+    background-color: #1E2235;
+}
+
+/*focus-visible*/
+.buttoon:focus-visible {
+    outline: 3px solid #7C5CFF;
+    background-color: #181B2C;
+}
+
+/*focus-within*/
+.caja {
+    padding: 20px;
+    border: 2px solid #7C5CFF;
+}
+
+.caja:focus-within {
+    background-color: #181B2C;
+}
+
+/*link*/
+a:link {
+    color: #38BDF8;
+}
+
+/*visited*/
+a:visited {
+    color: #A78BFA;
+}
+
+/*any-link*/
+a:any-link {
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/*local-link*/
+a:local-link {
+    color: #38BDF8;
+}
+
+/* target*/
+section:target {
+    background-color: #121420;
+}
+
+/*scope*/
+p {
+    border: 2px solid #38BDF8;
+    background-color: #181B2C;
+}
+
+/*enabled*/
+.input1:enabled {
+    background-color: #121420;
+}
+
+/*disabled*/
+.input2:disabled {
+    background-color: #1E2235;
+}
+
+/*checked*/
+.input3:checked {
+    accent-color: #7C5CFF;
+}
+
+/*indeterminate*/
+.input4:indeterminate {
+    outline: 3px solid #38BDF8;
+}
+
+/*default*/
+.input5:default {
+    outline: 3px solid #7C5CFF;
+}
+
+/*requi#966141*/
+.input6:requi#966141 {
+    border: 2px solid #7C5CFF;
+}
+
+/*optional*/
+.input7:optional {
+    border: 2px solid #38BDF8;
+}
+
+/*valid*/
+.input8:valid {
+    border: 2px solid #34D399;
+}
+
+/*invalid*/
+.input8:invalid {
+    border: 2px solid #F87171;
+}
+
+/*user-valid*/
+.input8:user-valid {
+    border: 2px solid #34D399;
+}
+
+/*user-invalid*/
+.input8:user-invalid {
+    border: 2px solid #F87171;
+}
+
+/*in-range*/
+.input9:in-range {
+    background-color: #172A3A;
+}
+
+/*out-of-range*/
+.input10:out-of-range {
+    background-color: #3A1D2A;
+}
+
+/*read-only*/
+.input11:read-only {
+    background-color: #121420;
+}
+
+/*:read-write*/
+.input12:read-write {
+    background-color: #181B2C;
+}
+
+/*placeholder-shown*/
+.input13:placeholder-shown {
+    background-color: #121420;
+}
+
+/*autofill*/
+.input14:autofill {
+    border: 2px solid #7C5CFF;
+}
+
+/*blank*/
+.input15:blank {
+    border: 2px solid #38BDF8;
+}
+
+/* 1. ROOT */
+.pd {
+    background-color: #121420;
+}
+
+/* 2. EMPTY */
+.caja-vacia:empty {
+    background-color: #1E2235;
+}
+
+.caja-vacia:empty {
+    background-color: #1E2235;
+    width: 150px;
+    height: 50px;
+    border: 2px solid #7C5CFF;
+}
+
+/* 3. FIRST-CHILD */
+.primero li:first-child {
+    background-color: #1E2235;
+}
+
+/* 4. LAST-CHILD */
+.ultimo li:last-child {
+    background-color: #181B2C;
+}
+
+/* 5. ONLY-CHILD */
+.unico p:only-child {
+    background-color: #172A3A;
+}
+
+/* 6. FIRST-OF-TYPE */
+.grupo1 p:first-of-type {
+    color: #F4F6FB;
+}
+
+/* 7. LAST-OF-TYPE */
+.grupo2 p:last-of-type {
+    color: #F4F6FB;
+}
+
+/* 8. ONLY-OF-TYPE */
+.grupo3 p:only-of-type {
+    color: #F4F6FB;
+}
+
+/* 1. NTH-CHILD */
+.lista1 li:nth-child(2) {
+    background-color: #181B2C;
+}
+
+/* 2. NTH-LAST-CHILD */
+.lista2 li:nth-last-child(2) {
+    background-color: #1E2235;
+}
+
+/* 3. NTH-OF-TYPE */
+.lista3 p:nth-of-type(2) {
+    color: #F4F6FB;
+}
+
+/* 4. NTH-LAST-OF-TYPE */
+.lista4 p:nth-last-of-type(2) {
+    color: #F4F6FB;
+}
+
+/* 1. NOT */
+.texto:not(.especial) {
+    color: #F4F6FB;
+}
+
+/* 2. IS */
+:is(h3, h4) {
+    color: #F4F6FB;
+}
+
+/* 3. WHERE */
+:where(h3, h4) {
+    background-color: #1E2235;
+}
+
+/* 4. HAS */
+.caja:has(p) {
+    background-color: #172A3A;
+}
+
+/*LANG*/
+p:lang(es) {
+    color: #F4F6FB;
+}
+
+p:lang(en) {
+    color: #F4F6FB;
+}
+
+p:lang(fr) {
+    color: #F4F6FB;
+}
+
+/*dir()*/
+p:dir(ltr) {
+    background-color: #1E2235;
+    text-align: left;
+}
+
+p:dir(rtl) {
+    background-color: #1E2235;
+    text-align: right;
+}
+
+/*target*/
+#contenido:target {
+    background-color: #1E2235;
+    padding: 15px;
+}
+
+/*fullscreen*/
+#pantalla:fullscreen {
+    background-color: #1E2235;
+    color: #F4F6FB;
+    padding: 50px;
+}
+
+/*modal*/
+dialog:modal {
+    background-color: #1E2235;
+    border: 2px solid #7C5CFF;
+    border-radius: 10px;
+}
+
+/*playing*/
+video:playing {
+    border: 4px solid #38BDF8;
+}
+
+/*paused*/
+video:paused {
+    border: 4px solid #7C5CFF;
+}
+
+:root {
+    --color-extra: #7C5CFF;
+    --fondo-extra: #121420;
+}
+
+.extra-title {
+    background-color: var(--color-extra);
+    color: #F4F6FB;
+    padding: 18px;
+    text-align: center;
+}
+
+.extra-intro {
+    background: var(--fondo-extra);
+    padding: 14px;
+    text-align: center;
+}
+
+.extra-card {
+    background: #181B2C;
+    border: 2px solid #2A2E45;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 8px 0;
+}
+
+.extra-card h6 {
+    color: #F4F6FB;
+    font-weight: bold;
+}
+
+.extra-card p {
+    background: #121420;
+    padding: 8px;
+}
+
+.extra-card button,
+.extra-card summary {
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.demo-root span {
+    color: #38BDF8;
+    font-weight: bold;
+}
+
+@scope (#scope-demo) {
+    :scope {
+        border: 3px dashed #38BDF8;
+        padding: 8px;
+        border-radius: 8px;
+    }
+
+    p {
+        color: #F4F6FB;
+    }
+}
+
+mi-tarjeta:defined {
+    display: inline-block;
+    padding: 10px;
+    background: #121420;
+    border: 2px solid #38BDF8;
+    border-radius: 8px;
+}
+
+.open-demo[open] {
+    background: #181B2C;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+#demo-popover {
+    padding: 15px;
+    border: 2px solid #7C5CFF;
+    border-radius: 10px;
+    background: #181B2C;
+}
+
+#demo-popover:popover-open {
+    box-shadow: 0 0 15px #38BDF8;
+}
+
+.pip-demo:picture-in-picture {
+    border: 5px solid #7C5CFF;
+}
+
+.of-demo .filtro:nth-child(2 of .filtro) {
+    background: #1E2235;
+    font-weight: bold;
+}
+
+.odd-demo li:nth-child(odd) {
+    background: #181B2C;
+}
+
+.even-demo li:nth-child(even) {
+    background: #121420;
+}
+
+.three-demo li:nth-child(3n) {
+    background: #181B2C;
+    font-weight: bold;
+}
+
+.three-plus-demo li:nth-child(3n + 1) {
+    background: #1E2235;
+    font-weight: bold;
+}
+
+.last-two-demo li:nth-last-child(2) {
+    background: #121420;
+    font-weight: bold;
+}
+
+.type-three-demo p:nth-of-type(3) {
+    background: #181B2C;
+    font-weight: bold;
+}
+
+.type-last-demo p:nth-last-of-type(2) {
+    background: #181B2C;
+    font-weight: bold;
+}
+
+.has-image-demo:has(img) {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #121420;
+    border: 2px solid #38BDF8;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+.has-image-demo img {
+    max-width: 100px;
+    border-radius: 6px;
+}
+
+.check-parent-demo:has(input:checked) {
+    display: block;
+    padding: 12px;
+    background: #121420;
+    border: 2px solid #38BDF8;
+    border-radius: 8px;
+}
+
+.not-demo span:not(.destacado) {
+    display: inline-block;
+    background: #121420;
+    padding: 8px;
+    margin: 4px;
+    border-radius: 6px;
+}
+
+.not-demo .destacado {
+    display: inline-block;
+    background: #1E2235;
+    padding: 8px;
+    margin: 4px;
+    border-radius: 6px;
+}
+
+.extra-card ul {
+    padding-left: 24px;
+}
+
+.extra-card li {
+    padding: 5px;
+    margin: 2px;
+}
+
+.extra-card small {
+    display: block;
+    margin-top: 8px;
+    color: #94A3B8;
+}
+
+@media (max-width: 576px) {
+    .extra-card {
+        margin: 5px 0;
+    }
+}
